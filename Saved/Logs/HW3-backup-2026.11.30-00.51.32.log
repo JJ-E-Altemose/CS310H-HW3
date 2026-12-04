@@ -1,0 +1,1576 @@
+﻿Log file open, 11/29/26 17:28:29
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogProfilingDebugging: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogWindows: Started CrashReportClient (pid=41724)
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: HW3
+LogCore: UnrealTraceServer: Trace store launch successful
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.0-CL-20979098"
+LogCsvProfiler: Display: Metadata set : engineversion="5.0.3-20979098+++UE5+Release-5.0"
+LogCsvProfiler: Display: Metadata set : commandline="" "C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/HW3.uproject" -AUTH_LOGIN=unused -AUTH_PASSWORD=b482ac99499248018f1b4126587fc7a3 -AUTH_TYPE=exchangecode -epicapp=UE_5.0 -epicenv=Prod -EpicPortal -epicusername=ViperTheSnlper -epicuserid=85c5a8e9fa7d405e9607cc4d8c49b09f -epiclocale=en -epicsandboxid=ue""
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (25H2) [10.0.26200.9974] "
+LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|Intel(R) Core(TM) i7-10700KF CPU @ 3.80GHz"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : loginid="2c40851e42bef94f6458a9b51b10bbde"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogPlatformFile: Not using cached read wrapper
+LogStats: Stats thread started at 0.320131
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -7:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-B3028D9D4EFD4A46C085FB842E8AE9AE
+         Session CrashGUID >====================================================
+LogConfig: Display: Loading VulkanPC ini files took 0.04 seconds
+LogConfig: Display: Loading Android ini files took 0.04 seconds
+LogConfig: Display: Loading Mac ini files took 0.04 seconds
+LogConfig: Display: Loading HoloLens ini files took 0.04 seconds
+LogConfig: Display: Loading IOS ini files took 0.04 seconds
+LogConfig: Display: Loading Unix ini files took 0.05 seconds
+LogConfig: Display: Loading Windows ini files took 0.05 seconds
+LogConfig: Display: Loading TVOS ini files took 0.05 seconds
+LogConfig: Display: Loading LinuxArm64 ini files took 0.06 seconds
+LogConfig: Display: Loading Linux ini files took 0.06 seconds
+LogPluginManager: Mounting Engine plugin Bridge
+LogPluginManager: Mounting Engine plugin FastBuildController
+LogPluginManager: Mounting Engine plugin MeshPainting
+LogPluginManager: Mounting Engine plugin XGEController
+LogPluginManager: Mounting Engine plugin Paper2D
+LogPluginManager: Mounting Engine plugin AISupport
+LogPluginManager: Mounting Engine plugin EnvironmentQueryEditor
+LogPluginManager: Mounting Engine plugin AnimationModifierLibrary
+LogPluginManager: Mounting Engine plugin AnimationSharing
+LogPluginManager: Mounting Engine plugin BlendSpaceMotionAnalysis
+LogPluginManager: Mounting Engine plugin ControlRig
+LogPluginManager: Mounting Engine plugin IKRig
+LogPluginManager: Mounting Engine plugin ControlRigSpline
+LogPluginManager: Mounting Engine plugin CLionSourceCodeAccess
+LogPluginManager: Mounting Engine plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting Engine plugin GitSourceControl
+LogPluginManager: Mounting Engine plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting Engine plugin NullSourceCodeAccess
+LogPluginManager: Mounting Engine plugin PerforceSourceControl
+LogPluginManager: Mounting Engine plugin PixWinPlugin
+LogPluginManager: Mounting Engine plugin PropertyAccessNode
+LogPluginManager: Mounting Engine plugin PlasticSourceControl
+LogPluginManager: Mounting Engine plugin PluginUtils
+LogPluginManager: Mounting Engine plugin RiderSourceCodeAccess
+LogPluginManager: Mounting Engine plugin SubversionSourceControl
+LogPluginManager: Mounting Engine plugin TextureFormatOodle
+LogPluginManager: Mounting Engine plugin TraceDataFilters
+LogPluginManager: Mounting Engine plugin UObjectPlugin
+LogPluginManager: Mounting Engine plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting Engine plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin AutomationUtils
+LogPluginManager: Mounting Engine plugin DatasmithContent
+LogPluginManager: Mounting Engine plugin BackChannel
+LogPluginManager: Mounting Engine plugin ChaosCloth
+LogPluginManager: Mounting Engine plugin ChaosClothEditor
+LogPluginManager: Mounting Engine plugin ChaosEditor
+LogPluginManager: Mounting Engine plugin ChaosNiagara
+LogPluginManager: Mounting Engine plugin ChaosSolverPlugin
+LogPluginManager: Mounting Engine plugin VariantManagerContent
+LogPluginManager: Mounting Engine plugin CharacterAI
+LogPluginManager: Mounting Engine plugin FullBodyIK
+LogPluginManager: Mounting Engine plugin GeometryCollectionPlugin
+LogPluginManager: Mounting Engine plugin MeshModelingToolsetExp
+LogPluginManager: Mounting Engine plugin OpenImageDenoise
+LogPluginManager: Mounting Engine plugin PlanarCut
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogPluginManager: Mounting Engine plugin ProxyLODPlugin
+LogPluginManager: Mounting Engine plugin PythonScriptPlugin
+LogPluginManager: Mounting Engine plugin SkeletalReduction
+LogPluginManager: Mounting Engine plugin OodleNetwork
+LogPluginManager: Mounting Engine plugin CameraShakePreviewer
+LogPluginManager: Mounting Engine plugin GameplayCameras
+LogPluginManager: Mounting Engine plugin AssetManagerEditor
+LogPluginManager: Mounting Engine plugin CryptoKeys
+LogPluginManager: Mounting Engine plugin CurveEditorTools
+LogPluginManager: Mounting Engine plugin DataValidation
+LogPluginManager: Mounting Engine plugin EditorDebugTools
+LogPluginManager: Mounting Engine plugin EditorScriptingUtilities
+LogPluginManager: Mounting Engine plugin FacialAnimation
+LogPluginManager: Mounting Engine plugin GameplayTagsEditor
+LogPluginManager: Mounting Engine plugin GeometryMode
+LogPluginManager: Mounting Engine plugin MacGraphicsSwitching
+LogPluginManager: Mounting Engine plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting Engine plugin MaterialAnalyzer
+LogPluginManager: Mounting Engine plugin PluginBrowser
+LogPluginManager: Mounting Engine plugin Niagara
+LogPluginManager: Mounting Engine plugin SequencerAnimTools
+LogPluginManager: Mounting Engine plugin SpeedTreeImporter
+LogPluginManager: Mounting Engine plugin WorldPartitionHLODUtilities
+LogPluginManager: Mounting Engine plugin AlembicImporter
+LogPluginManager: Mounting Engine plugin AndroidMedia
+LogPluginManager: Mounting Engine plugin AvfMedia
+LogPluginManager: Mounting Engine plugin ImgMedia
+LogPluginManager: Mounting Engine plugin MediaCompositing
+LogPluginManager: Mounting Engine plugin MediaPlayerEditor
+LogPluginManager: Mounting Engine plugin WebMMedia
+LogPluginManager: Mounting Engine plugin WmfMedia
+LogPluginManager: Mounting Engine plugin OnlineBase
+LogPluginManager: Mounting Engine plugin OnlineSubsystem
+LogPluginManager: Mounting Engine plugin OnlineSubsystemOculus
+LogPluginManager: Mounting Engine plugin OnlineSubsystemNull
+LogPluginManager: Mounting Engine plugin UdpMessaging
+LogPluginManager: Mounting Engine plugin TcpMessaging
+LogPluginManager: Mounting Engine plugin OnlineSubsystemUtils
+LogPluginManager: Mounting Engine plugin LauncherChunkInstaller
+LogPluginManager: Mounting Engine plugin ActorSequence
+LogPluginManager: Mounting Engine plugin LevelSequenceEditor
+LogPluginManager: Mounting Engine plugin MatineeToLevelSequence
+LogPluginManager: Mounting Engine plugin TemplateSequence
+LogPluginManager: Mounting Engine plugin SequencerScripting
+LogPluginManager: Mounting Engine plugin ActorLayerUtilities
+LogPluginManager: Mounting Engine plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin AndroidFileServer
+LogPluginManager: Mounting Engine plugin AndroidMoviePlayer
+LogPluginManager: Mounting Engine plugin AndroidPermission
+LogPluginManager: Mounting Engine plugin AppleImageUtils
+LogPluginManager: Mounting Engine plugin AppleMoviePlayer
+LogPluginManager: Mounting Engine plugin ArchVisCharacter
+LogPluginManager: Mounting Engine plugin AssetTags
+LogPluginManager: Mounting Engine plugin AudioCapture
+LogPluginManager: Mounting Engine plugin AudioSynesthesia
+LogPluginManager: Mounting Engine plugin CableComponent
+LogPluginManager: Mounting Engine plugin ChunkDownloader
+LogPluginManager: Mounting Engine plugin CustomMeshComponent
+LogPluginManager: Mounting Engine plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin GeometryCache
+LogPluginManager: Mounting Engine plugin GeometryProcessing
+LogPluginManager: Mounting Engine plugin GoogleCloudMessaging
+LogPluginManager: Mounting Engine plugin GooglePAD
+LogPluginManager: Mounting Engine plugin HairStrands
+LogPluginManager: Mounting Engine plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin LocationServicesBPLibrary
+LogPluginManager: Mounting Engine plugin MeshModelingToolset
+LogPluginManager: Mounting Engine plugin MobilePatchingUtils
+LogPluginManager: Mounting Engine plugin OpenXR
+LogPluginManager: Mounting Engine plugin ProceduralMeshComponent
+LogPluginManager: Mounting Engine plugin PropertyAccessEditor
+LogPluginManager: Mounting Engine plugin ResonanceAudio
+LogPluginManager: Mounting Engine plugin RuntimePhysXCooking
+LogPluginManager: Mounting Engine plugin SignificanceManager
+LogPluginManager: Mounting Engine plugin SoundFields
+LogPluginManager: Mounting Engine plugin Synthesis
+LogPluginManager: Mounting Engine plugin WebMMoviePlayer
+LogPluginManager: Mounting Engine plugin WindowsDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin WindowsMoviePlayer
+LogPluginManager: Mounting Engine plugin InterchangeEditor
+LogPluginManager: Mounting Engine plugin Interchange
+LogPluginManager: Mounting Engine plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting Engine plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting Engine plugin OnlineSubsystemIOS
+LogPluginManager: Mounting Engine plugin OnlineServices
+LogPluginManager: Mounting Engine plugin OculusVR
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Bridge/Content/' mounted to '/Bridge/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/2D/Paper2D/Content/' mounted to '/Paper2D/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Developer/AnimationSharing/Content/' mounted to '/AnimationSharing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/ControlRig/Content/' mounted to '/ControlRig/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/IKRig/Content/' mounted to '/IKRig/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/ControlRigSpline/Content/' mounted to '/ControlRigSpline/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Enterprise/DatasmithContent/Content/' mounted to '/DatasmithContent/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosClothEditor/Content/' mounted to '/ChaosClothEditor/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosNiagara/Content/' mounted to '/ChaosNiagara/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosSolverPlugin/Content/' mounted to '/ChaosSolverPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/FullBodyIK/Content/' mounted to '/FullBodyIK/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/GeometryCollectionPlugin/Content/' mounted to '/GeometryCollectionPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/MeshModelingToolsetExp/Content/' mounted to '/MeshModelingToolsetExp/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/PythonScriptPlugin/Content/' mounted to '/PythonScriptPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/GeometryMode/Content/' mounted to '/GeometryMode/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/FX/Niagara/Content/' mounted to '/Niagara/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/SpeedTreeImporter/Content/' mounted to '/SpeedTreeImporter/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Media/MediaCompositing/Content/' mounted to '/MediaCompositing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/MovieScene/SequencerScripting/Content/' mounted to '/SequencerScripting/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/AudioSynesthesia/Content/' mounted to '/AudioSynesthesia/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/GeometryProcessing/Content/' mounted to '/GeometryProcessing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/HairStrands/Content/' mounted to '/HairStrands/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/MeshModelingToolset/Content/' mounted to '/MeshModelingToolset/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/OpenXR/Content/' mounted to '/OpenXR/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/ResonanceAudio/Content/' mounted to '/ResonanceAudio/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/Synthesis/Content/' mounted to '/Synthesis/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/Oculus/OculusVR/Content/' mounted to '/OculusVR/'
+SourceControl: Source control is disabled
+SourceControl: Source control is disabled
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: Created online subsystem instance for: NULL
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogHMD: Failed loading OVRPlugin 1.65.0
+LogInit: Build: ++UE5+Release-5.0-CL-20979098
+LogInit: Engine Version: 5.0.3-20979098+++UE5+Release-5.0
+LogInit: Compatible Engine Version: 5.0.0-19505902+++UE5+Release-5.0
+LogInit: Net CL: 19505902
+LogInit: OS: Windows 11 (25H2) [10.0.26200.9974] (), CPU: Intel(R) Core(TM) i7-10700KF CPU @ 3.80GHz, GPU: NVIDIA GeForce RTX 3070
+LogInit: Compiled (64-bit): Jul  7 2022 02:16:06
+LogInit: Compiled with Visual C++: 19.29.30138.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE5+Release-5.0
+LogInit: Command Line:  -AUTH_LOGIN=unused -AUTH_PASSWORD=b482ac99499248018f1b4126587fc7a3 -AUTH_TYPE=exchangecode -epicapp=UE_5.0 -epicenv=Prod -EpicPortal -epicusername=ViperTheSnlper -epicuserid=85c5a8e9fa7d405e9607cc4d8c49b09f -epiclocale=en -epicsandboxid=ue
+LogInit: Base Directory: D:/BPICGAMES/UE_5.0/Engine/Binaries/Win64/
+LogInit: Allocator: Mimalloc
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 34
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 20
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 59
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 3
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   UE5-Main (697DD581-E64F-41AB-AA4A-51ECBEB7B628): 59
+LogDevObjectVersion:   UE5-Release (D89B5E42-24BD-4D46-8412-ACA8DF641779): 36
+LogDevObjectVersion:   UE5-PrivateFrosty (59DA5D52-1232-4948-B878-597870B8E98B): 8
+LogDevObjectVersion:   UE5-Dev-Cooker (26075A32-730F-4708-88E9-8C32F1599D05): 0
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogDevObjectVersion:   UE5-Dev-LWCRendering (30D58BE3-95EA-4282-A6E3-B159D8EBB06A): 1
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogInit: Object subsystem initialized
+LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
+LogConfig: CVar [[con.DebugLateCheat:1]] deferred - dummy variable created
+LogConfig: CVar [[r.DetectAndWarnOfBadDrivers:0]] deferred - dummy variable created
+LogConfig: CVar [[LogNamedEventFilters:Frame *]] deferred - dummy variable created
+LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variable created
+LogConfig: CVar [[QualityLevelMapping:high]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[VisualizeCalibrationColorMaterialPath:None]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[VisualizeCalibrationGrayscaleMaterialPath:None]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[MaxSkinBones:(Default=65536,PerPlatform=(("Mobile", 256)))]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.Mobile.AllowSoftwareOcclusion:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.VT.EnableCompressZlib:1]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.VT.EnableCompressCrunch:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.DistanceFieldBuild.EightBit:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.GenerateLandscapeGIData:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.DistanceFieldBuild.Compress:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.TessellationAdaptivePixelsPerTriangle:48.000000]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[TranslucentSortAxis:(X=0.000000,Y=-1.000000,Z=0.000000)]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.EyeAdaptation.EditorOnly:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[r.SSGI.Enable:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:293][  0]LogConfig: CVar [[bDefaultParticleCutouts:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[r.SupportAtmosphericFog:1]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[r.MobileDynamicPointLightsUseStaticBranch:1]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[r.LightPropagationVolume:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[bStreamSkeletalMeshLODs:(Default=False,PerPlatform=())]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[bDiscardSkeletalMeshOptionalLODs:(Default=False,PerPlatform=())]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VisualizeCalibrationCustomMaterialPath:None]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+[2026.11.30-00.28.30:294][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[s.MaxPackageSummarySize:16384]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__SoundBase]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__MaterialInterface]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__DeviceProfileManager]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+[2026.11.30-00.28.30:294][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Average",ToolTip="Simulates average internet conditions")]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Bad",ToolTip="Simulates laggy internet conditions")]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [Engine]
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[DefaultPVRTCQuality:1]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[DefaultASTCQualityBySpeed:1]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[DefaultASTCQualityBySize:3]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:WidgetBlueprint]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GroupActor]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MetaData]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ObjectRedirector]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NavMeshRenderingComponent]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ReflectionCaptureComponent]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:TextRenderComponent]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:Font]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MaterialExpression]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MatineeActorCameraAnim]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraEmitter]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraScript]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleEmitter]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleLODLevel]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleModule]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SubUVAnimation]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SoundNode]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GameplayEffectUIData]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:WidgetBlueprint]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:GroupActor]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MetaData]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:ObjectRedirector]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MatineeActorCameraAnim]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.AllowStaticLighting]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.GBuffer]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.VelocityOutputPass]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.SelectiveBasePassOutputs]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.DBuffer]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Symbols]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.GenerateSymbols]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.WriteSymbols]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.AllowUniqueSymbols]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.ExtraData]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Optimize]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.CompileShadersForDevelopment]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.MobileHDR]] deferred - dummy variable created
+[2026.11.30-00.28.30:294][  0]LogConfig: CVar [[VersionedIntRValues:r.UsePreExposure]] deferred - dummy variable created
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2026.11.30-00.28.30:298][  0]LogConfig: CVar [[r.HairStrands.Interpolation.UseSingleGuide:0]] deferred - dummy variable created
+[2026.11.30-00.28.30:307][  0]LogD3D12RHI: Aftermath initialized
+[2026.11.30-00.28.30:307][  0]LogD3D12RHI: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+[2026.11.30-00.28.30:582][  0]LogHMD: Optional extension XR_VARJO_quad_views is not available
+[2026.11.30-00.28.30:582][  0]LogHMD: Optional extension XR_KHR_binding_modification is not available
+[2026.11.30-00.28.30:582][  0]LogHMD: Optional extension XR_EXT_dpad_binding is not available
+[2026.11.30-00.28.30:586][  0]LogHMD: Initialized OpenXR on Oculus runtime version 1.208.0
+[2026.11.30-00.28.30:853][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 3070 (Max supported Feature Level 12_1, shader model 6.6)
+[2026.11.30-00.28.30:853][  0]LogD3D12RHI: Adapter has 8017MB of dedicated video memory, 0MB of dedicated system memory, and 48995MB of shared system memory, 2 output[s]
+[2026.11.30-00.28.30:863][  0]LogD3D12RHI: Found D3D12 adapter 1: Microsoft Basic Render Driver (Max supported Feature Level 12_1, shader model 6.6)
+[2026.11.30-00.28.30:863][  0]LogD3D12RHI: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 48995MB of shared system memory, 0 output[s]
+[2026.11.30-00.28.31:036][  0]LogD3D12RHI: Found D3D12 adapter 2: NVIDIA GeForce RTX 3070 (Max supported Feature Level 12_1, shader model 6.6)
+[2026.11.30-00.28.31:036][  0]LogD3D12RHI: Adapter has 8017MB of dedicated video memory, 0MB of dedicated system memory, and 48995MB of shared system memory, 0 output[s]
+[2026.11.30-00.28.31:036][  0]LogD3D12RHI: Chosen D3D12 Adapter Id = 0
+[2026.11.30-00.28.31:036][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2026.11.30-00.28.31:036][  0]LogDeviceProfileManager: Applying CVar settings loaded from the selected device profile: [WindowsEditor]
+[2026.11.30-00.28.31:036][  0]LogHAL: Display: Platform has ~ 64 GB [68555063296 / 68719476736 / 64], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.11.30-00.28.31:036][  0]LogDeviceProfileManager: Going up to parent DeviceProfile [Windows]
+[2026.11.30-00.28.31:036][  0]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.11.30-00.28.31:036][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.11.30-00.28.31:037][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2026.11.30-00.28.31:037][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Config/WindowsEditor/Editor.ini]
+[2026.11.30-00.28.31:037][  0]LogInit: Computer: VIPERS_PC
+[2026.11.30-00.28.31:037][  0]LogInit: User: jacob
+[2026.11.30-00.28.31:037][  0]LogInit: CPU Page size=4096, Cores=8
+[2026.11.30-00.28.31:037][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.11.30-00.28.31:037][  0]LogMemory: Memory total: Physical=63.8GB (64GB approx)
+[2026.11.30-00.28.31:037][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2026.11.30-00.28.31:037][  0]LogMemory: Process Physical Memory: 309.72 MB used, 330.70 MB peak
+[2026.11.30-00.28.31:037][  0]LogMemory: Process Virtual Memory: 270.19 MB used, 272.25 MB peak
+[2026.11.30-00.28.31:037][  0]LogMemory: Physical Memory: 24334.06 MB used,  41045.14 MB free, 65379.20 MB total
+[2026.11.30-00.28.31:037][  0]LogMemory: Virtual Memory: 31177.65 MB used,  43269.55 MB free, 74447.20 MB total
+[2026.11.30-00.28.31:037][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.11.30-00.28.31:045][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.11.30-00.28.31:062][  0]LogInit: Physics initialised using underlying interface: Chaos
+[2026.11.30-00.28.31:063][  0]LogInit: Using OS detected language (en-US).
+[2026.11.30-00.28.31:063][  0]LogInit: Using OS detected locale (en-US).
+[2026.11.30-00.28.31:066][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2026.11.30-00.28.31:208][  0]LogInit: Setting process to per monitor DPI aware
+[2026.11.30-00.28.31:227][  0]LogWindowsTextInputMethodSystem: Available input methods:
+[2026.11.30-00.28.31:227][  0]LogWindowsTextInputMethodSystem:   - English (United States) - (Keyboard).
+[2026.11.30-00.28.31:227][  0]LogWindowsTextInputMethodSystem:   - English (United States) - Touch Input Correction (TSF IME).
+[2026.11.30-00.28.31:227][  0]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.11.30-00.28.31:247][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.11.30-00.28.31:247][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.11.30-00.28.31:491][  0]LogD3D12RHI: InitD3DDevice: -D3DDebug = off -D3D12GPUValidation = off
+[2026.11.30-00.28.31:497][  0]LogD3D12RHI: [Aftermath] Aftermath crash dumping enabled
+[2026.11.30-00.28.31:497][  0]LogD3D12RHI: Emitting draw events for PIX profiling.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: [Aftermath] Aftermath enabled and primed
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: [Aftermath] Aftermath resource tracking enabled
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device1 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device2 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device3 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device4 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device5 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device6 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: ID3D12Device7 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: D3D12 ray tracing tier 1.0 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: D3D12 ray tracing tier 1.1 is supported.
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: Mesh shader tier 1.0 is supported
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: AtomicInt64OnTypedResource is supported
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: AtomicInt64OnGroupShared is supported
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: AtomicInt64OnDescriptorHeapResource is supported
+[2026.11.30-00.28.31:646][  0]LogD3D12RHI: Shader Model 6.6 atomic64 is supported
+[2026.11.30-00.28.31:695][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for 3D Queue 0
+[2026.11.30-00.28.31:708][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for Copy Queue 0
+[2026.11.30-00.28.31:737][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for Compute Queue 0
+[2026.11.30-00.28.31:751][  0]LogD3D12RHI: Display: Not using pipeline state disk cache per r.D3D12.PSO.DiskCache=0
+[2026.11.30-00.28.31:751][  0]LogD3D12RHI: Display: Not using driver-optimized pipeline state disk cache per r.D3D12.PSO.DriverOptimizedDiskCache=0
+[2026.11.30-00.28.31:778][  0]LogD3D12RHI:     GPU DeviceId: 0x2484 (for the marketing name, search the web for "GPU Device Id")
+[2026.11.30-00.28.31:778][  0]LogWindows: Attached monitors:
+[2026.11.30-00.28.31:778][  0]LogWindows:     resolution: 1920x1080, work area: (1920, 0) -> (3840, 1032), device: '\\.\DISPLAY1'
+[2026.11.30-00.28.31:778][  0]LogWindows:     resolution: 1920x1080, work area: (0, 0) -> (1920, 1032), device: '\\.\DISPLAY2' [PRIMARY]
+[2026.11.30-00.28.31:778][  0]LogWindows: Found 2 attached monitors.
+[2026.11.30-00.28.31:778][  0]LogWindows: EnumDisplayDevices:
+[2026.11.30-00.28.31:778][  0]LogWindows:    0. 'NVIDIA GeForce RTX 3070' (P:0 D:1), name: '\\.\DISPLAY1'
+[2026.11.30-00.28.31:779][  0]LogWindows:    1. 'NVIDIA GeForce RTX 3070' (P:1 D:1), name: '\\.\DISPLAY2'
+[2026.11.30-00.28.31:779][  0]LogWindows:    2. 'NVIDIA GeForce RTX 3070' (P:0 D:0), name: '\\.\DISPLAY3'
+[2026.11.30-00.28.31:779][  0]LogWindows:    3. 'NVIDIA GeForce RTX 3070' (P:0 D:0), name: '\\.\DISPLAY4'
+[2026.11.30-00.28.31:779][  0]LogWindows:    4. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY5'
+[2026.11.30-00.28.31:780][  0]LogWindows:    5. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY6'
+[2026.11.30-00.28.31:780][  0]LogWindows:    6. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY7'
+[2026.11.30-00.28.31:780][  0]LogWindows:    7. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY8'
+[2026.11.30-00.28.31:780][  0]LogWindows:    8. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY9'
+[2026.11.30-00.28.31:781][  0]LogWindows:    9. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY10'
+[2026.11.30-00.28.31:781][  0]LogWindows:    10. 'Meta Virtual Monitor' (P:0 D:0), name: '\\.\DISPLAY11'
+[2026.11.30-00.28.31:781][  0]LogWindows: DebugString: GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter FoundDriverCount:4 
+[2026.11.30-00.28.31:781][  0]LogD3D12RHI:     Adapter Name: NVIDIA GeForce RTX 3070
+[2026.11.30-00.28.31:781][  0]LogD3D12RHI:   Driver Version: 591.86 (internal:32.0.15.9186, unified:591.86)
+[2026.11.30-00.28.31:781][  0]LogD3D12RHI:      Driver Date: 1-20-2026
+[2026.11.30-00.28.31:781][  0]LogRHI: Texture pool is 4566 MB (70% of 6524 MB)
+[2026.11.30-00.28.31:781][  0]LogD3D12RHI: Async texture creation enabled
+[2026.11.30-00.28.31:781][  0]LogD3D12RHI: RHI has support for 64 bit atomics
+[2026.11.30-00.28.31:789][  0]LogRHI: GeForceNow SDK initialized: 0
+[2026.11.30-00.28.31:796][  0]LogTurnkeySupport: Running Turnkey SDK detection: ' -ScriptsForProject="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/HW3.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/TurnkeyReport_0.log" -log="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/TurnkeyLog_0.log" -project="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/HW3.uproject"  -platform=all'
+[2026.11.30-00.28.31:796][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""D:/BPICGAMES/UE_5.0/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/HW3.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/TurnkeyReport_0.log" -log="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/TurnkeyLog_0.log" -project="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/HW3.uproject"  -platform=all" ]
+[2026.11.30-00.28.31:829][  0]LogTextureFormatETC2: Display: ETC2 Texture loading DLL: TextureConverter.dll
+[2026.11.30-00.28.31:839][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.5
+[2026.11.30-00.28.31:839][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.11.30-00.28.31:848][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.11.30-00.28.31:873][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'HoloLens'
+[2026.11.30-00.28.31:873][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'HoloLensClient'
+[2026.11.30-00.28.31:878][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.11.30-00.28.31:878][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.11.30-00.28.31:883][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2026.11.30-00.28.31:883][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxEditor'
+[2026.11.30-00.28.31:883][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.11.30-00.28.31:883][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.11.30-00.28.31:888][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64'
+[2026.11.30-00.28.31:888][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64Server'
+[2026.11.30-00.28.31:888][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64Client'
+[2026.11.30-00.28.31:891][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.11.30-00.28.31:891][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.11.30-00.28.31:898][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.11.30-00.28.31:898][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.11.30-00.28.31:898][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.11.30-00.28.31:898][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.11.30-00.28.31:898][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.11.30-00.28.31:908][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.11.30-00.28.31:911][  0]LogTargetPlatformManager: Unable to find audio format BINKA from hinted modules, loading all potential format modules to find it
+[2026.11.30-00.28.31:911][  0]LogTargetPlatformManager: Loaded format module AudioFormatADPCM
+[2026.11.30-00.28.31:911][  0]LogTargetPlatformManager:   ADPCM
+[2026.11.30-00.28.31:911][  0]LogTargetPlatformManager:   PCM
+[2026.11.30-00.28.31:914][  0]LogTargetPlatformManager: Loaded format module AudioFormatBink
+[2026.11.30-00.28.31:914][  0]LogTargetPlatformManager:   BINKA
+[2026.11.30-00.28.31:914][  0]LogTargetPlatformManager: Loaded format module AudioFormatOgg
+[2026.11.30-00.28.31:914][  0]LogTargetPlatformManager:   OGG
+[2026.11.30-00.28.31:914][  0]LogTargetPlatformManager: Loaded format module AudioFormatOpus
+[2026.11.30-00.28.31:914][  0]LogTargetPlatformManager:   OPUS
+[2026.11.30-00.28.31:952][  0]LogTargetPlatformManager: Unable to find shader format SF_METAL from hinted modules, loading all potential format modules to find it
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager: Loaded format module MetalShaderFormat
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL_MRT
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL_TVOS
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL_MRT_TVOS
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL_SM5
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL_MACES3_1
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   SF_METAL_MRT_MAC
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager: Loaded format module ShaderFormatD3D
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   PCD3D_SM6
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   PCD3D_SM5
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   PCD3D_ES31
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   D3D_ES3_1_HOLOLENS
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager: Loaded format module ShaderFormatOpenGL
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   GLSL_150_ES31
+[2026.11.30-00.28.31:959][  0]LogTargetPlatformManager:   GLSL_ES3_1_ANDROID
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager: Loaded format module ShaderFormatVectorVM
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager:   VVM_1_0
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager: Loaded format module VulkanShaderFormat
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager:   SF_VULKAN_SM5
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager:   SF_VULKAN_ES31_ANDROID
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager:   SF_VULKAN_ES31
+[2026.11.30-00.28.31:963][  0]LogTargetPlatformManager:   SF_VULKAN_SM5_ANDROID
+[2026.11.30-00.28.31:963][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2026.11.30-00.28.31:963][  0]LogShaderCompilers: Display: Compiling shader autogen file: C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.11.30-00.28.31:964][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.11.30-00.28.31:964][  0]LogShaderCompilers: Display: Compiling shader autogen file: C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/ShaderAutogen/PCD3D_ES31/AutogenShaderHeaders.ush
+[2026.11.30-00.28.31:964][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.11.30-00.28.31:967][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.11.30-00.28.31:967][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchy Hierarchy.
+[2026.11.30-00.28.31:967][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.30-00.28.31:967][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchy Hierarchy.
+[2026.11.30-00.28.31:982][  0]LogTurnkeySupport: Completed SDK detection: ExitCode = -2147450730
+[2026.11.30-00.28.31:982][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1230 MiB)
+[2026.11.30-00.28.31:982][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.30-00.28.31:982][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchy Hierarchy.
+[2026.11.30-00.28.31:989][  0]LogDerivedDataCache: Speed tests for C:/Users/jacob/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.01 seconds
+[2026.11.30-00.28.31:989][  0]LogDerivedDataCache: Display: Performance to C:/Users/jacob/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.05ms. RandomReadSpeed=789.28MBs, RandomWriteSpeed=205.87MBs. Assigned SpeedClass 'Local'
+[2026.11.30-00.28.31:990][  0]LogDerivedDataCache: Using Local data cache path C:/Users/jacob/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.11.30-00.28.31:990][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2026.11.30-00.28.31:990][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchy Hierarchy.
+[2026.11.30-00.28.31:996][  0]LogVirtualization: VirtualizationSystem name found in ini file: None
+[2026.11.30-00.28.31:996][  0]LogVirtualization: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.11.30-00.28.31:997][  0]LogShaderCompilers: Guid format shader working directory is -8 characters bigger than the processId version (C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Intermediate/Shaders/WorkingDirectory/40124/).
+[2026.11.30-00.28.31:997][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/jacob/AppData/Local/Temp/UnrealShaderWorkingDir/3478D5AE49FC8C99557E2589D3D0BA42/'.
+[2026.11.30-00.28.31:997][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.11.30-00.28.31:997][  0]LogShaderCompilers: Display: Using Local Shader Compiler with 8 workers.
+[2026.11.30-00.28.33:120][  0]LogSlate: Using FreeType 2.10.0
+[2026.11.30-00.28.33:121][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.11.30-00.28.33:160][  0]LogAssetRegistry: FAssetRegistry took 0.0134 seconds to start up
+[2026.11.30-00.28.33:168][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.11.30-00.28.33:340][  0]LogSerialization: UsePackageTrailer: 'false'
+[2026.11.30-00.28.33:341][  0]LogTexture: Display: Texture Encode Speed: FinalIfAvailable (editor).
+[2026.11.30-00.28.33:661][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2026.11.30-00.28.33:661][  0]LogDeviceProfileManager: Active device profile: [00000733B2975B00][00000733A6ECA000 50] WindowsEditor
+[2026.11.30-00.28.33:661][  0]LogDeviceProfileManager: Profiles: [00000733B29755C0][00000733A6EC5000 50] Windows, [00000733B2975B00][00000733A6ECA000 50] WindowsEditor, [00000733B2974980][00000733A68E5000 50] WindowsServer, [00000733B2975400][00000733A6E97800 50] WindowsClient, [00000733B2971A40][00000733A6EC0000 50] IOS, [00000733B2975240][00000733978FA000 50] iPadAir2, [00000733B2976200][00000733B2B62800 50] IPadPro, [00000733B2976580][00000733B2B60000 50] iPadAir3, [00000733B2974EC0][00000733B2B67800 50] iPadAir4, [00000733B2975E80][00000733B2B6A000 50] iPadMini4, [00000733B2971880][00000733B2B6C800 50] iPadMini5, [00000733B2975080][00000733A6DCC800 50] iPadMini6, [00000733B2978F80][00000733B2B75000 50] iPhone6S, [00000733B2979300][00000733B2B72800 50] iPhone7, [00000733B2979680][00000733B2B70000 50] iPodTouch7, [00000733B2973F00][00000733B2B7A000 50] iPhone6SPlus, [00000733B2977380][00000733B2B7C800 50] iPhone7Plus, [00000733B2973800][00000733B2B65000 50] iPhoneSE, [00000733B29701C0][00000733B2BA0000 50] iPhone8, [00000733B2971180][00000733B2BA5000 50] iPhone8Plus, [00000733B2978180][00000733B2BA7800 50] iPhoneX, [00000733B29763C0][00000733B2BAA000 50] iPhoneXS, [00000733B2979A00][00000733B2BAC800 50] iPhoneXSMax, [00000733B2972D80][00000733B2B77800 50] iPhoneXR, [00000733B2979140][00000733B2BB0000 50] iPhone11, [00000733B2978C00][00000733B2BB5000 50] iPhone11Pro, [00000733B2976AC0][00000733B2BB7800 50] iPhone11ProMax, [00000733B2976040][00000733B2BBA000 50] iPhoneSE2, [00000733B29740C0][00000733B2BBC800 50] iPhone12Mini, [00000733B2972F40][00000733B2BA2800 50] iPhone12, [00000733B2974280][00000733B2BC0000 50] iPhone12Pro, [00000733B29771C0][00000733B2BC5000 50] iPhone12ProMax, [00000733B2972840][00000733B2BC7800 50] iPhone13Mini, [00000733B2975940][00000733B2BCA000 50] iPhone13, [00000733B2974600][00000733B2BCC800 50] iPhone13Pro, [00000733B2971DC0][00000733B2BB2800 50] iPhone13ProMax, [00000733B29794C0][00000733B2BF0000 50] iPadPro105, [00000733B2976900][00000733B2BF5000 50] iPadPro129, [00000733B2978A40][00000733B2BF7800 50] iPadPro97, [00000733B2979BC0][00000733B2BFA000 50] iPadPro2_129, [00000733B2973B80][00000733B2BFC800 50] iPad5, [00000733B2978880][00000733B2BC2800 50] iPad6, [00000733B29716C0][00000733B2C00000 50] iPad7, [00000733B2977FC0][00000733B2C05000 50] iPad8, [00000733B2972BC0][00000733B2C07800 50] iPad9, [00000733B2978500][00000733B2C0A000 50] iPadPro11, [00000733B2975CC0][00000733B2C0C800 50] iPadPro2_11, [00000733B2972680][00000733B2BF2800 50] iPadPro3_11, [00000733B29732C0][00000733B2C10000 50] iPadPro3_129, [00000733B29778C0][00000733B2C15000 50] iPadPro4_129, [00000733B2976C80][00000733B2C17800 50] iPadPro5_129, [00000733B2977C40][00000733B2C1A000 50] AppleTV, [00000733B2973D40][00000733B2C1C800 50] AppleTV4K, [00000733B2971C00][00000733B2C02800 50] TVOS, [00000733B297B0C0][00000733B2C32800 50] Mac, [00000733B297B440][00000733B2C30000 50] MacEditor, [00000733B297A9C0][00000733B2C37800 50] MacClient, [00000733B2978340][00000733B2C3A000 50] MacServer, [00000733B297B600][00000733B2C12800 50] Linux, [00000733B297BEC0][00000733B2C3C800 50] LinuxEditor, [00000733B2977540][00000733B2C40000 50] LinuxArm64Editor, [00000733B297AF00][00000733B2C45000 50] LinuxArm64, [00000733B297A800][00000733B2C47800 50] LinuxClient, [00000733B2972A00][00000733B2C4A000 50] LinuxArm64Client, [00000733B2977700][00000733B2C4C800 50] LinuxServer, [00000733B297AB80][00000733B2C35000 50] LinuxArm64Server, [00000733B297CB00][00000733B2C50000 50] Android, [00000733B297C940][00000733B2C55000 50] Android_Preview_OpenGL, [00000733B297A640][00000733B2C57800 50] Android_Preview_Vulkan, [00000733B2976E40][00000733B2C5A000 50] Android_Low, [00000733B2971500][00000733B2C5C800 50] Android_Mid, [00000733B2972300][00000733B2C42800 50] Android_High, [00000733B297A480][00000733B2C60000 50] Android_Default, [00000733B2976740][00000733B2C65000 50] Android_Adreno4xx, [00000733B29786C0][00000733B2C67800 50] Android_Adreno5xx_Low, [00000733B297C240][00000733B2C6A000 50] Android_Adreno5xx, [00000733B297A100][00000733B2C6C800 50] Android_Adreno6xx, [00000733B297B7C0][00000733B2C52800 50] Android_Adreno6xx_Vulkan, [00000733B2972140][00000733B2C70000 50] Android_Adreno7xx, [00000733B2977A80][00000733B2C75000 50] Android_Adreno7xx_Vulkan, [00000733B2971340][00000733B2C77800 50] Android_Mali_T6xx, [00000733B297C400][00000733B2C7A000 50] Android_Mali_T7xx, [00000733B2973100][00000733B2C7C800 50] Android_Mali_T8xx, [00000733B29747C0][00000733B2C62800 50] Android_Mali_G71, [00000733B2974B40][00000733B2C90000 50] Android_Mali_G72, [00000733B297BD00][00000733B2C95000 50] Android_Mali_G72_Vulkan, [00000733B29739C0][00000733B2C97800 50] Android_Mali_G76, [00000733B297CCC0][00000733B2C9A000 50] Android_Mali_G76_Vulkan, [00000733B297B980][00000733B2C9C800 50] Android_Mali_G77, [00000733B297D740][00000733B2C72800 50] Android_Mali_G77_Vulkan, [00000733B2971F80][00000733B2CA0000 50] Android_Mali_G78, [00000733B297C780][00000733B2CA5000 50] Android_Mali_G78_Vulkan, [00000733B2977000][00000733B2CA7800 50] Android_Mali_G710, [00000733B2979F40][00000733B2CAA000 50] Android_Mali_G710_Vulkan, [00000733B2977E00][00000733B2CAC800 50] Android_Xclipse_920, [00000733B297CE80][00000733B2C92800 50] Android_Xclipse_920_Vulkan, [00000733B2978DC0][00000733B2CB0000 50] Android_Vulkan_SM5, [00000733B297E540][00000733B2CB5000 50] Android_PowerVR_G6xxx, [00000733B297A2C0][00000733B2CB7800 50] Android_PowerVR_GT7xxx, [00000733B2973480][00000733B2CBA000 50] Android_PowerVR_GE8xxx, [00000733B297D3C0][00000733B2CBC800 50] Android_PowerVR_GM9xxx, [00000733B2973640][00000733B2CA2800 50] Android_PowerVR_GM9xxx_Vulkan, [00000733B297C5C0][00000733B2CC0000 50] Android_TegraK1, [00000733B297DC80][00000733B2CC5000 50] Android_Unknown_Vulkan, [00000733B297AD40][00000733B2CC7800 50] Oculus_Quest, [00000733B297F180][00000733B2CCA000 50] Oculus_Quest2, [00000733B2974440][00000733B2CCC800 50] HoloLens, 
+[2026.11.30-00.28.33:661][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.11.30-00.28.33:686][  0]LogTexture: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.11.30-00.28.33:843][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.11.30-00.28.33:843][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2026.11.30-00.28.33:843][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.11.30-00.28.33:843][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2026.11.30-00.28.33:843][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.11.30-00.28.33:863][  0]LogNetVersion: HW3 1.0.0, NetCL: 19505902, EngineNetVer: 23, GameNetVer: 0 (Checksum: 3683181201)
+[2026.11.30-00.28.33:996][  0]LogSlate: Border
+[2026.11.30-00.28.33:996][  0]LogSlate: BreadcrumbButton
+[2026.11.30-00.28.33:996][  0]LogSlate: Default
+[2026.11.30-00.28.33:996][  0]LogSlate: Icons.Save
+[2026.11.30-00.28.33:996][  0]LogSlate: Icons.Toolbar.Settings
+[2026.11.30-00.28.33:996][  0]LogSlate: ListView
+[2026.11.30-00.28.33:996][  0]LogSlate: SoftwareCursor_CardinalCross
+[2026.11.30-00.28.33:996][  0]LogSlate: SoftwareCursor_Grab
+[2026.11.30-00.28.33:996][  0]LogSlate: TableView.DarkRow
+[2026.11.30-00.28.33:996][  0]LogSlate: TableView.Row
+[2026.11.30-00.28.33:996][  0]LogSlate: TreeView
+[2026.11.30-00.28.34:181][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.34:208][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.34:208][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.34:300][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2026.11.30-00.28.34:311][  0]LogUObjectArray: 20625 objects as part of root set at end of initial load.
+[2026.11.30-00.28.34:311][  0]LogUObjectAllocator: 5604136 out of 0 bytes used by permanent object pool.
+[2026.11.30-00.28.34:311][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.11.30-00.28.34:554][  0]LogPython: Using Python 3.9.7
+[2026.11.30-00.28.35:547][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: 0D7AD48945AE215BB960E585F52C7F4D | Instance: 8BE9F8D045FCB9901A738883921CB37D (VIPERS_PC-40124).
+[2026.11.30-00.28.35:589][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.11.30-00.28.35:598][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.11.30-00.28.35:689][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.35:693][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.35:706][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.35:716][  0]LogUProjectInfo: Found projects:
+[2026.11.30-00.28.35:883][  0]LogOpenImageDenoise: OIDN starting up
+[2026.11.30-00.28.36:054][  0]LogOnline: Oculus: Oculus Startup!
+[2026.11.30-00.28.36:087][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.11.30-00.28.36:112][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.30-00.28.36:112][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.30-00.28.36:313][  0]LogCollectionManager: Loaded 0 collections in 0.000670 seconds
+[2026.11.30-00.28.36:349][  0]LogFileCache: Scanning file cache for directory 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Collections/' took 0.00s
+[2026.11.30-00.28.36:349][  0]LogFileCache: Scanning file cache for directory 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/Developers/jacob/Collections/' took 0.00s
+[2026.11.30-00.28.36:349][  0]LogFileCache: Scanning file cache for directory 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/Collections/' took 0.00s
+[2026.11.30-00.28.36:349][  0]LogOcInput: OculusInput pre-init called
+[2026.11.30-00.28.36:863][  0]LogEngine: Initializing Engine...
+[2026.11.30-00.28.37:019][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.11.30-00.28.37:269][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.11.30-00.28.37:269][  0]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.28.37:277][  0]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.28.37:298][  0]LogAIModule: Creating AISystem for world Untitled
+[2026.11.30-00.28.37:298][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.11.30-00.28.37:313][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.11.30-00.28.37:314][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.11.30-00.28.37:314][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.11.30-00.28.37:314][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.11.30-00.28.37:315][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.28.37:315][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.28.37:315][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.28.37:315][  0]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.28.37:315][  0]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.28.37:315][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.28.37:320][  0]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.28.37:368][  0]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.28.37:369][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.28.37:372][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.28.37:372][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.28.37:374][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2026.11.30-00.28.37:374][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.11.30-00.28.37:376][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.11.30-00.28.37:376][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=1
+[2026.11.30-00.28.37:376][  0]LogInit: FAudioDevice initialized.
+[2026.11.30-00.28.37:376][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.11.30-00.28.37:376][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.11.30-00.28.37:376][  0]LogInit: Texture streaming: Enabled
+[2026.11.30-00.28.37:400][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 5.0.3-20979098+++UE5+Release-5.0
+[2026.11.30-00.28.37:410][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2026.11.30-00.28.37:424][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.11.30-00.28.37:431][  0]LogLiveCoding: Display: Starting LiveCoding
+[2026.11.30-00.28.37:431][  0]LogLiveCoding: Display: LiveCodingConsole Arguments: UnrealEditor Win64 Development
+[2026.11.30-00.28.39:724][  0]LogLiveCoding: Display: First instance in process group "UE_HW3_0x2b371b75", spawning console
+[2026.11.30-00.28.39:724][  0]LogLiveCoding: Display: Waiting for server
+[2026.11.30-00.28.39:724][  0]LogLiveCoding: Display: Successfully initialized, removing startup thread
+[2026.11.30-00.28.39:755][  0]LogInit: Transaction tracking system initialized
+[2026.11.30-00.28.39:811][  0]BlueprintLog: New page: Editor Load
+[2026.11.30-00.28.39:945][  0]LocalizationService: Localization service is disabled
+[2026.11.30-00.28.39:977][  0]TimingProfiler: Initialize
+[2026.11.30-00.28.39:977][  0]TimingProfiler: OnSessionChanged
+[2026.11.30-00.28.39:977][  0]LoadingProfiler: Initialize
+[2026.11.30-00.28.39:977][  0]LoadingProfiler: OnSessionChanged
+[2026.11.30-00.28.39:977][  0]NetworkingProfiler: Initialize
+[2026.11.30-00.28.39:978][  0]NetworkingProfiler: OnSessionChanged
+[2026.11.30-00.28.39:978][  0]MemoryProfiler: Initialize
+[2026.11.30-00.28.39:978][  0]MemoryProfiler: OnSessionChanged
+[2026.11.30-00.28.40:497][  0]LogFileCache: Scanning file cache for directory 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/' took 0.01s
+[2026.11.30-00.28.40:497][  0]LogLevelSequenceEditor: LevelSequenceEditor subsystem initialized.
+[2026.11.30-00.28.40:572][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.11.30-00.28.40:574][  0]SourceControl: Source control is disabled
+[2026.11.30-00.28.40:574][  0]LogUnrealEdMisc: Loading editor; pre map load, took 11.916
+[2026.11.30-00.28.40:574][  0]Cmd: MAP LOAD FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Maps/VRTemplateMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.11.30-00.28.40:574][  0]LightingResults: New page: Lighting Build
+[2026.11.30-00.28.40:579][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.28.40:579][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.28.40:579][  0]MapCheck: New page: Map Check
+[2026.11.30-00.28.40:579][  0]LightingResults: New page: Lighting Build
+[2026.11.30-00.28.40:584][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.11.30-00.28.40:588][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.34ms
+[2026.11.30-00.28.41:425][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'VRTemplateMap'.
+[2026.11.30-00.28.41:425][  0]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.28.41:425][  0]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.28.41:425][  0]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.28.41:434][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.11.30-00.28.41:443][  0]LogRenderer: Warning: Deprectaed CVar r.BasePassOutputsVelocity is set to 0. Remove and use r.VelocityOutputPass instead.
+[2026.11.30-00.28.41:443][  0]LogRenderer: Warning: Deprectaed CVar r.VertexDeformationOutputsVelocity is set to 0. Remove and use r.Velocity.EnableVertexDeformation instead.
+[2026.11.30-00.28.41:445][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.11.30-00.28.41:445][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.11.30-00.28.41:445][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.205ms to complete.
+[2026.11.30-00.28.41:445][  0]LogFileHelpers: Loading map 'VRTemplateMap' took 0.871
+[2026.11.30-00.28.41:453][  0]LogUnrealEdMisc: Total Editor Startup Time, took 12.794
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: ================================================
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: Total job queries 0, among them cache hits 0 (0.00%)
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: Tracking 0 distinct input hashes that result in 0 distinct outputs (0.00%)
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: RAM used: 0.00 MB (0.00 GB) of 3276.80 MB (3.20 GB) budget. Usage: 0.00%
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: Shaders Compiled: 0
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: Jobs assigned 0, completed 0 (0.00%)
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 0.00 s
+[2026.11.30-00.28.41:453][  0]LogShaderCompilers: Display: ================================================
+[2026.11.30-00.28.41:580][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.28.41:584][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.28.41:589][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.28.41:595][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.28.41:630][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/StarterContent.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:630][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:630][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:630][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:631][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:631][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:633][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:633][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:634][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:634][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:635][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:635][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:636][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:636][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:636][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:636][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:637][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:637][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:638][  0]LogPakFile: Display: Mounted Pak file 'D:/BPICGAMES/UE_5.0/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2026.11.30-00.28.41:638][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2026.11.30-00.28.41:638][  0]LogFeaturePack: Error: Error in Feature pack D:/BPICGAMES/UE_5.0/FeaturePacks/TP_VirtualRealityBP.upack. Failed to parse manifest: Invalid Json Token. Line: 43 Ch: 4
+[2026.11.30-00.28.41:822][  0]LogSlate: Took 0.000315 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.11.30-00.28.41:824][  0]LogSlate: Took 0.000313 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.11.30-00.28.41:826][  0]LogSlate: Took 0.000208 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.11.30-00.28.41:843][  0]LogViewport: Scene viewport resized to 1526x894, mode Windowed.
+[2026.11.30-00.28.41:971][  0]LogStall: Startup...
+[2026.11.30-00.28.41:972][  0]LogStall: Startup complete.
+[2026.11.30-00.28.41:981][  0]LogLoad: (Engine Initialization) Total time: 13.32 seconds
+[2026.11.30-00.28.41:981][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2026.11.30-00.28.42:013][  0]LogAssetRegistry: Asset discovery search completed in 8.8544 seconds
+[2026.11.30-00.28.42:023][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000003 seconds (updated 0 objects)
+[2026.11.30-00.28.42:047][  0]LogNiagara: Compiling System NiagaraSystem /Game/VRTemplate/VFX/NS_MenuLaser.NS_MenuLaser took 0.704948 sec, no shader worker used.
+[2026.11.30-00.28.42:050][  0]LogNiagara: Compiling System NiagaraSystem /Game/VRTemplate/VFX/NS_PlayAreaBounds.NS_PlayAreaBounds took 0.687019 sec, no shader worker used.
+[2026.11.30-00.28.42:055][  0]LogNiagara: Compiling System NiagaraSystem /Game/VRTemplate/VFX/NS_TeleportRing.NS_TeleportRing took 0.675312 sec, no shader worker used.
+[2026.11.30-00.28.42:061][  0]LogNiagara: Compiling System NiagaraSystem /Game/VRTemplate/VFX/NS_TeleportTrace.NS_TeleportTrace took 0.651932 sec, no shader worker used.
+[2026.11.30-00.28.42:077][  0]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.28.42:078][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.11.30-00.28.42:663][  2]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.28.43:335][  4]LogSlate: Took 0.000180 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: invalid HTTP response code received. URL: https://10.42.10.124:50443/, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: request failed, libcurl error: 7 (Couldn't connect to server)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: libcurl info message cache 0 (  Trying 10.42.10.124...)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: libcurl info message cache 1 (TCP_NODELAY set)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: libcurl info message cache 2 (connect to 10.42.10.124 port 50443 failed: Timed out)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: libcurl info message cache 3 (Failed to connect to 10.42.10.124 port 50443: Timed out)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82300: libcurl info message cache 4 (Closing connection 0)
+[2026.11.30-00.29.03:105][ 64]LogHoloLensTargetPlatform: Warning: HoloLens device automatic connect attempt failed without http response. Previous log lines may contain more information about the failed request (often bad ip/port). You may be able to use 'add unlisted device' to connect
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: invalid HTTP response code received. URL: https://10.42.10.124:50443/, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: request failed, libcurl error: 7 (Couldn't connect to server)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 0 (Found bundle for host 10.42.10.124: 0x7339f870150 [serially])
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 1 (Hostname 10.42.10.124 was found in DNS cache)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 2 (  Trying 10.42.10.124...)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 3 (TCP_NODELAY set)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 4 (connect to 10.42.10.124 port 50443 failed: Timed out)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 5 (Failed to connect to 10.42.10.124 port 50443: Timed out)
+[2026.11.30-00.29.03:105][ 64]LogHttp: Warning: 00000733A3A82D00: libcurl info message cache 6 (Closing connection 1)
+[2026.11.30-00.29.03:105][ 64]LogHoloLensTargetPlatform: Warning: HoloLens device automatic connect attempt failed without http response. Previous log lines may contain more information about the failed request (often bad ip/port). You may be able to use 'add unlisted device' to connect
+[2026.11.30-00.30.32:094][330]LogDerivedDataCache: C:/Users/jacob/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.040 and deleted 0 file(s) with total size 0 MiB.
+[2026.11.30-00.30.49:528][457]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.30.49:539][457]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-00.30.49:539][457]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:30:49 AM)
+[2026.11.30-00.30.49:542][457]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.11.30-00.30.49:543][457]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2026.11.30-00.30.49:543][457]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.30.49:549][457]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006305s)
+[2026.11.30-00.30.49:549][457]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.006395s)
+[2026.11.30-00.30.49:549][457]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.30.49:549][457]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.30.49:549][457]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.30.49:550][457]LogPlayLevel: PIE: World Init took: (0.000657s)
+[2026.11.30-00.30.49:556][457]LogUObjectHash: Compacting FUObjectHashTables data took   0.37ms
+[2026.11.30-00.30.49:556][457]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.11.30-00.30.49:556][457]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.30.49:556][457]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.30.49:556][457]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.30.49:556][457]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.30.49:557][457]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.30.49:557][457]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.30.49:557][457]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.30.49:557][457]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.30.49:557][457]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.30.49:557][457]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.30.49:557][457]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.30.49:559][457]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.30.49:595][457]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.30.49:595][457]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.30.49:595][457]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.30.49:595][457]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.30.49:596][457]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.11.30-00.30.49:596][457]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.11.30-00.30.49:598][457]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.11.30-00.30.49:598][457]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2026.11.30-00.30.49:598][457]LogInit: FAudioDevice initialized.
+[2026.11.30-00.30.49:598][457]LogAudio: Display: Audio Device (ID: 2) registered with world 'VRTemplateMap'.
+[2026.11.30-00.30.49:615][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.30.49:638][457]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.30.49:643][457]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.30.49
+[2026.11.30-00.30.49:643][457]LogWorld: Bringing up level for play took: 0.005561
+[2026.11.30-00.30.49:647][457]LogOnline: OSS: Created online subsystem instance for: :Context_3
+[2026.11.30-00.30.49:647][457]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.30.49:667][457]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.30.49:668][457]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.30.49:669][457]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.30.49:669][457]vr.PixelDensity = "1"
+[2026.11.30-00.30.49:672][457]PIE: Server logged in
+[2026.11.30-00.30.49:674][457]PIE: Play in editor total start time 0.135 seconds.
+[2026.11.30-00.30.49:712][457]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.30.49:754][457]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.30.49:765][457]LogRenderer: Warning: Resizing VR buffer to 4128 by 2272
+[2026.11.30-00.30.57:750][554]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.30.57:750][554]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.30.57:765][556]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.30.57:986][571]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.30.57:986][571]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.30.58:753][626]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.30.58:753][626]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.30.59:017][645]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.30.59:018][645]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.30.59:937][711]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.30.59:937][711]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.31.00:201][730]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.31.00:201][730]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.31.02:312][882]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.02:659][907]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.03:033][934]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.03:368][958]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.03:756][986]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.03:992][  3]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.06:826][207]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.07:298][241]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.31.07:298][241]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.31.07:464][253]LogBlueprintUserMessages: [VRPawn_C_0] KERNLP
+[2026.11.30-00.31.07:464][253]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.31.08:118][300]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.08:256][310]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.08:604][335]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.08:714][343]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:019][365]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:172][376]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:340][388]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:408][393]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:576][405]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:658][411]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:826][423]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.09:935][431]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:074][441]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:186][449]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:311][458]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:422][466]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:576][477]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:659][483]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.31.10:673][484]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.31.16:771][922]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.31.16:828][926]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.31.32:715][ 65]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.31.32:716][ 65]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.31.32:716][ 65]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.31.32:718][ 65]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.31.32:719][ 65]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.31.32:729][ 65]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.31.32:731][ 65]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.31.32:738][ 65]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.11.30-00.31.32:738][ 65]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.31.32:739][ 65]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2026.11.30-00.31.32:741][ 65]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2026.11.30-00.31.32:746][ 65]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.31.32:746][ 65]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.31.32:747][ 65]LogUObjectHash: Compacting FUObjectHashTables data took   0.38ms
+[2026.11.30-00.31.33:017][ 66]LogPlayLevel: Display: Destroying online subsystem :Context_3
+[2026.11.30-00.33.17:954][379]LogSlate: Took 0.000334 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.11.30-00.33.17:964][379]LogSlate: Took 0.000295 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.11.30-00.33.19:684][559]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/VRTemplate/Blueprints/DISP.DISP
+[2026.11.30-00.33.19:684][559]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.33.20:821][559]LogSlate: Took 0.000357 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.11.30-00.33.25:000][835]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/VRTemplate/Blueprints/ActorComp.ActorComp
+[2026.11.30-00.33.25:000][835]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.33.28:826][949]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/VRTemplate/Blueprints/Pistol.Pistol
+[2026.11.30-00.33.28:826][949]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.33.31:919][ 58]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/VRTemplate/Blueprints/Menu.Menu
+[2026.11.30-00.33.31:920][ 58]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.33.37:103][324]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/VRTemplate/Blueprints/VRPawn.VRPawn
+[2026.11.30-00.33.37:103][324]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.34.11:080][944]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/Pistol" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Pistol.uasset" SILENT=true
+[2026.11.30-00.34.11:086][944]LogPackageLocalizationCache: Processed 29 localized package path(s) for 1 prioritized culture(s) in 0.005184 seconds
+[2026.11.30-00.34.11:099][944]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/Pistol
+[2026.11.30-00.34.11:100][944]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Pistol0FDEFCC14ABFC3AE1A7152ABDE55C681.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Pistol.uasset'
+[2026.11.30-00.34.11:126][944]AssetCheck: New page: Asset Save: Pistol
+[2026.11.30-00.34.11:126][944]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/Pistol.Pistol
+[2026.11.30-00.34.14:571][972]BlueprintLog: New page: Compile Pistol
+[2026.11.30-00.34.14:703][972]LogUObjectHash: Compacting FUObjectHashTables data took   1.14ms
+[2026.11.30-00.34.29:066][195]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.34.29:073][195]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.30-00.34.29:076][195]LogPlayLevel: [PlayLevel] Compiling VRPawn before play...
+[2026.11.30-00.34.29:359][195]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.11.30-00.34.29:360][195]LogPlayLevel: PlayLevel: Blueprint regeneration took 285 ms (1 blueprints)
+[2026.11.30-00.34.29:360][195]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:34:29 AM)
+[2026.11.30-00.34.29:360][195]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.34.29:367][195]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006415s)
+[2026.11.30-00.34.29:367][195]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.006500s)
+[2026.11.30-00.34.29:367][195]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.34.29:367][195]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.34.29:367][195]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.34.29:367][195]LogPlayLevel: PIE: World Init took: (0.000633s)
+[2026.11.30-00.34.29:409][195]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.11.30-00.34.29:410][195]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.34.29:410][195]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.34.29:410][195]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.34.29:410][195]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.34.29:410][195]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.34.29:410][195]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.34.29:413][195]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.34.29:458][195]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.34.29:458][195]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.34.29:458][195]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.34.29:458][195]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.34.29:459][195]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.11.30-00.34.29:459][195]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.11.30-00.34.29:460][195]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.11.30-00.34.29:460][195]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.11.30-00.34.29:460][195]LogInit: FAudioDevice initialized.
+[2026.11.30-00.34.29:461][195]LogAudio: Display: Audio Device (ID: 3) registered with world 'VRTemplateMap'.
+[2026.11.30-00.34.29:526][195]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.34.29:754][195]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.34.29:758][195]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.34.29
+[2026.11.30-00.34.29:759][195]LogWorld: Bringing up level for play took: 0.004506
+[2026.11.30-00.34.29:761][195]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.11.30-00.34.29:762][195]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.34.29:763][195]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.34.29:764][195]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.34.29:765][195]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.34.29:765][195]vr.PixelDensity = "1"
+[2026.11.30-00.34.29:769][195]PIE: Server logged in
+[2026.11.30-00.34.29:773][195]PIE: Play in editor total start time 0.7 seconds.
+[2026.11.30-00.34.29:898][195]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.34.30:053][195]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.34.30:481][197]LogHMD: Error: Unexpected error on xrBeginFrame. Error code was XR_ERROR_CALL_ORDER_INVALID.
+[2026.11.30-00.34.33:170][204]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (L) Grip
+[2026.11.30-00.34.33:553][205]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.34.33:553][205]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (L) Grip
+[2026.11.30-00.34.42:565][226]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.34.43:550][228]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.34.43:848][229]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.34.46:463][235]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.34.47:324][237]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.34.48:205][239]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.34.50:382][244]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (L) Trigger
+[2026.11.30-00.34.57:162][260]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.35.07:921][285]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (L) Trigger
+[2026.11.30-00.35.10:594][291]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.35.11:029][292]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.35.11:887][294]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.12:315][295]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.19:469][312]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.19:899][313]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.22:081][318]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.22:971][320]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.26:677][329]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.27:022][330]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.27:753][332]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.28:105][333]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.28:833][335]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.29:562][337]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.29:938][338]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.30:731][340]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.35.31:085][341]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.35.32:170][344]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.35.32:508][345]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.35.32:888][346]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.35.34:228][350]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.35.36:318][356]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (L) Trigger
+[2026.11.30-00.35.39:302][366]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.35.39:302][366]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.35.40:088][368]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.35.40:088][368]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (L) Trigger
+[2026.11.30-00.35.41:076][369]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.35.43:646][376]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.35.43:646][376]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.35.43:646][376]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.35.43:656][376]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.35.43:656][376]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.35.43:667][376]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.35.43:671][376]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.35.43:714][376]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.35.43:714][376]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.11.30-00.35.43:715][376]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.11.30-00.35.43:721][376]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.35.43:721][376]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.35.43:722][376]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.11.30-00.35.43:877][377]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.11.30-00.35.56:081][467]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/VRTemplate/Blueprints/Target.Target_C
+[2026.11.30-00.35.56:081][467]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/VRTemplate/Blueprints/Target.Target_C
+[2026.11.30-00.35.56:082][467]LogActorFactory: Actor Factory spawned Blueprint /Game/VRTemplate/Blueprints/Target.Target as actor: Target_C /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.Target_C_0
+[2026.11.30-00.35.56:083][467]LogActorFactory: Actor Factory spawned Blueprint /Game/VRTemplate/Blueprints/Target.Target as actor: Target_C /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.Target_C_0
+[2026.11.30-00.35.57:365][486]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/VRTemplate/Blueprints/Target.Target_C
+[2026.11.30-00.35.57:365][486]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/VRTemplate/Blueprints/Target.Target_C
+[2026.11.30-00.35.57:366][486]LogActorFactory: Actor Factory spawned Blueprint /Game/VRTemplate/Blueprints/Target.Target as actor: Target_C /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.Target_C_1
+[2026.11.30-00.35.57:367][486]LogActorFactory: Actor Factory spawned Blueprint /Game/VRTemplate/Blueprints/Target.Target as actor: Target_C /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.Target_C_1
+[2026.11.30-00.35.57:535][487]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.01:729][508]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.09:163][557]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.09:183][559]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.10:241][564]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.11:941][575]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.12:208][577]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.14:246][645]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.16:674][652]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.11.30-00.36.16:700][652]LogSavePackage: Moving output files for package: /Game/VRTemplate/Maps/VRTemplateMap
+[2026.11.30-00.36.16:701][652]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/VRTemplateMap663EE94448CEFE746A9316B9866CB73F.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Maps/VRTemplateMap.umap'
+[2026.11.30-00.36.16:708][652]LogFileHelpers: No new changes to save!
+[2026.11.30-00.36.16:739][652]AssetCheck: New page: Asset Save: VRTemplateMap
+[2026.11.30-00.36.16:739][652]LogContentValidation: Display: Validating World /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap
+[2026.11.30-00.36.21:272][703]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/VRTemplate/Blueprints/Target.Target
+[2026.11.30-00.36.21:273][703]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.36.32:901][936]LogNavigationDataBuild: Navigation data generation finished in /Game/VRTemplate/Maps/VRTemplateMap.
+[2026.11.30-00.36.34:578][945]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/Target" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset" SILENT=true
+[2026.11.30-00.36.34:581][945]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/Target
+[2026.11.30-00.36.34:582][945]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/TargetF15F27AC4D0F2449EEFBE18304C85376.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset'
+[2026.11.30-00.36.34:597][945]AssetCheck: New page: Asset Save: Target
+[2026.11.30-00.36.34:597][945]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/Target.Target
+[2026.11.30-00.36.34:900][950]BlueprintLog: New page: Compile Target
+[2026.11.30-00.36.35:066][950]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.11.30-00.36.41:594][996]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.36.41:600][996]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-00.36.41:601][996]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:36:41 AM)
+[2026.11.30-00.36.41:601][996]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.36.41:609][996]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007856s)
+[2026.11.30-00.36.41:609][996]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.007958s)
+[2026.11.30-00.36.41:609][996]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.36.41:609][996]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.36.41:609][996]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.36.41:609][996]LogPlayLevel: PIE: World Init took: (0.000672s)
+[2026.11.30-00.36.41:863][996]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.11.30-00.36.41:864][996]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.36.41:864][996]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.36.41:864][996]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.36.41:864][996]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.36.41:864][996]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.36.41:864][996]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.36.41:866][996]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.36.41:905][996]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.36.41:905][996]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.36.41:905][996]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.36.41:905][996]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.36.41:906][996]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.11.30-00.36.41:906][996]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.11.30-00.36.41:908][996]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.11.30-00.36.41:908][996]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.11.30-00.36.41:908][996]LogInit: FAudioDevice initialized.
+[2026.11.30-00.36.41:908][996]LogAudio: Display: Audio Device (ID: 4) registered with world 'VRTemplateMap'.
+[2026.11.30-00.36.41:926][996]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.36.42:104][996]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.36.42:109][996]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.36.42
+[2026.11.30-00.36.42:110][996]LogWorld: Bringing up level for play took: 0.004708
+[2026.11.30-00.36.42:111][996]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2026.11.30-00.36.42:112][996]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.36.42:113][996]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.36.42:115][996]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.36.42:115][996]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.36.42:115][996]vr.PixelDensity = "1"
+[2026.11.30-00.36.42:122][996]PIE: Server logged in
+[2026.11.30-00.36.42:128][996]PIE: Play in editor total start time 0.528 seconds.
+[2026.11.30-00.36.42:157][996]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.36.42:385][996]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.36.52:859][ 23]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.36.53:285][ 25]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.37.01:987][ 45]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.02:376][ 46]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.07:836][ 60]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.08:240][ 61]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.13:061][ 73]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.37.13:472][ 74]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.37.24:111][100]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.37.24:528][101]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.37.34:635][126]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.35:630][128]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.36:680][131]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.37:471][133]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.37:869][134]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.38:297][135]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.39:510][138]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.40:436][140]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.37.40:436][140]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.37.44:249][150]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.37.45:058][151]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.39.22:352][660]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/VRPawn" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/VRPawn.uasset" SILENT=true
+[2026.11.30-00.39.22:423][660]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/VRPawn
+[2026.11.30-00.39.22:424][660]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/VRPawnAA4AF05C45BE55D15EC48F94CEFC0D1B.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/VRPawn.uasset'
+[2026.11.30-00.39.22:448][660]AssetCheck: New page: Asset Save: VRPawn
+[2026.11.30-00.39.22:448][660]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/VRPawn.VRPawn
+[2026.11.30-00.39.41:176][731]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.39.41:176][731]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.39.41:176][731]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.39.41:378][731]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.39.41:378][731]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.39.41:389][731]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.39.41:393][731]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.39.41:443][731]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.11.30-00.39.41:443][731]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.39.41:443][731]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.11.30-00.39.41:445][731]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.11.30-00.39.41:450][731]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.39.41:450][731]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.39.41:451][731]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2026.11.30-00.39.41:951][732]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2026.11.30-00.40.40:121][ 85]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/ActorComp" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/ActorComp.uasset" SILENT=true
+[2026.11.30-00.40.40:125][ 85]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/ActorComp
+[2026.11.30-00.40.40:125][ 85]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/ActorComp22FA2BCD40BEF80EA097C989BAF1CD6D.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/ActorComp.uasset'
+[2026.11.30-00.40.40:144][ 85]AssetCheck: New page: Asset Save: ActorComp
+[2026.11.30-00.40.40:144][ 85]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/ActorComp.ActorComp
+[2026.11.30-00.40.40:633][141]BlueprintLog: New page: Compile ActorComp
+[2026.11.30-00.40.40:701][141]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.11.30-00.40.44:906][622]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.40.44:912][622]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-00.40.44:912][622]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:40:44 AM)
+[2026.11.30-00.40.44:912][622]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.40.44:918][622]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006166s)
+[2026.11.30-00.40.44:918][622]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.006247s)
+[2026.11.30-00.40.44:918][622]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.40.44:918][622]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.40.44:919][622]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.40.44:919][622]LogPlayLevel: PIE: World Init took: (0.000671s)
+[2026.11.30-00.40.44:970][622]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.11.30-00.40.44:971][622]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.40.44:971][622]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.40.44:971][622]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.40.44:972][622]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.40.44:972][622]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.40.44:972][622]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.40.44:973][622]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.40.45:010][622]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.40.45:010][622]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.40.45:010][622]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.40.45:010][622]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.40.45:011][622]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2026.11.30-00.40.45:011][622]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.11.30-00.40.45:012][622]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.11.30-00.40.45:012][622]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2026.11.30-00.40.45:012][622]LogInit: FAudioDevice initialized.
+[2026.11.30-00.40.45:012][622]LogAudio: Display: Audio Device (ID: 5) registered with world 'VRTemplateMap'.
+[2026.11.30-00.40.45:030][622]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.40.45:220][622]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.40.45:224][622]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.40.45
+[2026.11.30-00.40.45:224][622]LogWorld: Bringing up level for play took: 0.004288
+[2026.11.30-00.40.45:226][622]LogOnline: OSS: Created online subsystem instance for: :Context_18
+[2026.11.30-00.40.45:227][622]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.40.45:227][622]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.40.45:229][622]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.40.45:230][622]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.40.45:230][622]vr.PixelDensity = "1"
+[2026.11.30-00.40.45:233][622]PIE: Server logged in
+[2026.11.30-00.40.45:235][622]PIE: Play in editor total start time 0.323 seconds.
+[2026.11.30-00.40.45:251][622]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.40.45:302][622]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.40.51:623][943]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.40.51:642][945]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.40.52:140][980]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.40.52:515][  7]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.40.53:696][ 92]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.40.53:834][102]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.40.57:500][363]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.40.57:582][369]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.40.58:598][442]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.40.58:751][453]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.40.59:530][509]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.40.59:739][524]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.00:059][547]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.00:170][555]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.00:350][568]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.00:489][578]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.00:628][588]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.00:781][599]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.00:934][610]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:099][622]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:184][628]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.01:294][636]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.01:351][640]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:503][651]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:573][656]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:684][664]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:796][672]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.01:796][672]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:879][678]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.41.01:948][683]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:059][691]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:184][700]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:296][708]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:407][716]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:518][724]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:628][732]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:727][739]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:837][747]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.02:949][755]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.03:074][764]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.03:198][773]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.03:310][781]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.03:559][799]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.03:697][809]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.03:948][827]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.04:086][837]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.04:422][861]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.06:308][ 21]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.41.06:728][ 29]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.06:728][ 29]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.06:728][ 29]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.41.07:116][ 31]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.07:116][ 31]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.10:996][297]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.41.10:996][297]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.41.10:996][297]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.41.11:000][297]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.41.11:000][297]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.41.11:012][297]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.41.11:016][297]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.41.11:062][297]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.11.30-00.41.11:063][297]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.41.11:063][297]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.11.30-00.41.11:064][297]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.11.30-00.41.11:068][297]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.41.11:068][297]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.41.11:070][297]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.11.30-00.41.11:094][298]LogPlayLevel: Display: Destroying online subsystem :Context_18
+[2026.11.30-00.41.30:250][190]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/Target" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset" SILENT=true
+[2026.11.30-00.41.30:255][190]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/Target
+[2026.11.30-00.41.30:256][190]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Target9541AD774FF3A5662A9497BF682736F9.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset'
+[2026.11.30-00.41.30:271][190]AssetCheck: New page: Asset Save: Target
+[2026.11.30-00.41.30:271][190]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/Target.Target
+[2026.11.30-00.41.31:804][360]BlueprintLog: New page: Compile Target
+[2026.11.30-00.41.31:806][360]LogBlueprint: Error: [AssetLog] C:\Users\jacob\OneDrive\Documents\Unreal Projects\HW3\Content\VRTemplate\Blueprints\Target.uasset: [Compiler] This blueprint (self) is not a ActorComp_C, therefore ' Target ' must have a connection.
+[2026.11.30-00.41.31:876][360]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2026.11.30-00.41.45:941][670]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/Target" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset" SILENT=true
+[2026.11.30-00.41.45:945][670]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/Target
+[2026.11.30-00.41.45:946][670]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/TargetD8CBCB3F46CF29D85E1383B5536D9A48.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset'
+[2026.11.30-00.41.45:962][670]AssetCheck: New page: Asset Save: Target
+[2026.11.30-00.41.45:962][670]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/Target.Target
+[2026.11.30-00.41.46:653][744]BlueprintLog: New page: Compile Target
+[2026.11.30-00.41.46:723][744]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2026.11.30-00.41.48:955][972]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.41.48:961][972]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-00.41.48:962][972]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:41:48 AM)
+[2026.11.30-00.41.48:962][972]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.41.48:969][972]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006648s)
+[2026.11.30-00.41.48:969][972]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.006741s)
+[2026.11.30-00.41.48:969][972]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.41.48:969][972]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.41.48:969][972]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.41.48:970][972]LogPlayLevel: PIE: World Init took: (0.000670s)
+[2026.11.30-00.41.49:017][972]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2026.11.30-00.41.49:019][972]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.41.49:019][972]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.41.49:019][972]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.41.49:019][972]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.41.49:019][972]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.41.49:019][972]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.41.49:022][972]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.41.49:057][972]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.41.49:057][972]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.41.49:057][972]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.41.49:057][972]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.41.49:057][972]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.11.30-00.41.49:057][972]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.11.30-00.41.49:059][972]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.11.30-00.41.49:059][972]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.11.30-00.41.49:059][972]LogInit: FAudioDevice initialized.
+[2026.11.30-00.41.49:059][972]LogAudio: Display: Audio Device (ID: 6) registered with world 'VRTemplateMap'.
+[2026.11.30-00.41.49:079][972]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.41.49:302][972]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.41.49:308][972]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.41.49
+[2026.11.30-00.41.49:308][972]LogWorld: Bringing up level for play took: 0.006432
+[2026.11.30-00.41.49:311][972]LogOnline: OSS: Created online subsystem instance for: :Context_19
+[2026.11.30-00.41.49:311][972]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.41.49:312][972]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.41.49:313][972]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.41.49:314][972]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.41.49:314][972]vr.PixelDensity = "1"
+[2026.11.30-00.41.49:319][972]PIE: Server logged in
+[2026.11.30-00.41.49:322][972]PIE: Play in editor total start time 0.36 seconds.
+[2026.11.30-00.41.49:354][972]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.41.49:447][972]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.41.53:943][309]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.53:963][311]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.41.53:999][313]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.55:706][436]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.56:053][461]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.56:290][478]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.41.57:249][547]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.57:402][558]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.59:778][729]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.41.59:945][741]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.00:528][783]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.42.00:722][797]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.42.01:417][847]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.01:570][858]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.01:834][877]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.01:932][884]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.02:363][915]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.02:543][928]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.02:780][945]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.02:905][954]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.03:405][990]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.03:544][  0]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.03:683][ 10]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.03:808][ 19]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.04:197][ 47]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.04:335][ 57]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.04:488][ 68]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.04:627][ 78]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.05:211][120]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.05:363][131]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.06:032][179]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.06:184][190]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.42.07:031][251]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.42.07:240][266]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.42.07:351][274]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.42.15:175][853]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.42.15:176][853]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.42.15:176][853]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.42.15:203][853]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.42.15:204][853]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.42.15:215][853]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.42.15:220][853]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.42.15:269][853]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.11.30-00.42.15:269][853]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.42.15:269][853]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2026.11.30-00.42.15:270][853]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2026.11.30-00.42.15:275][853]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.42.15:276][853]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.42.15:277][853]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.11.30-00.42.15:306][854]LogPlayLevel: Display: Destroying online subsystem :Context_19
+[2026.11.30-00.43.15:586][383]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/VRTemplate/Blueprints/Target" FILE="C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset" SILENT=true
+[2026.11.30-00.43.15:590][383]LogSavePackage: Moving output files for package: /Game/VRTemplate/Blueprints/Target
+[2026.11.30-00.43.15:591][383]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/TargetDD8A516E48D241C4F41F558DCD63C8FF.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Content/VRTemplate/Blueprints/Target.uasset'
+[2026.11.30-00.43.15:610][383]AssetCheck: New page: Asset Save: Target
+[2026.11.30-00.43.15:610][383]LogContentValidation: Display: Validating Blueprint /Game/VRTemplate/Blueprints/Target.Target
+[2026.11.30-00.44.16:196][501]BlueprintLog: New page: Compile Target
+[2026.11.30-00.44.16:269][501]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2026.11.30-00.44.23:348][164]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.44.23:354][164]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-00.44.23:354][164]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:44:23 AM)
+[2026.11.30-00.44.23:354][164]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.44.23:360][164]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006499s)
+[2026.11.30-00.44.23:360][164]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.006580s)
+[2026.11.30-00.44.23:360][164]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.44.23:360][164]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.44.23:361][164]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.44.23:361][164]LogPlayLevel: PIE: World Init took: (0.000752s)
+[2026.11.30-00.44.23:408][164]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.11.30-00.44.23:410][164]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.44.23:410][164]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.44.23:410][164]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.44.23:410][164]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.44.23:410][164]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.44.23:410][164]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.44.23:412][164]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.44.23:450][164]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.44.23:450][164]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.44.23:450][164]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.44.23:450][164]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.44.23:450][164]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2026.11.30-00.44.23:450][164]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.11.30-00.44.23:452][164]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.11.30-00.44.23:452][164]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2026.11.30-00.44.23:453][164]LogInit: FAudioDevice initialized.
+[2026.11.30-00.44.23:453][164]LogAudio: Display: Audio Device (ID: 7) registered with world 'VRTemplateMap'.
+[2026.11.30-00.44.23:471][164]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.44.23:651][164]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.44.23:654][164]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.44.23
+[2026.11.30-00.44.23:655][164]LogWorld: Bringing up level for play took: 0.003321
+[2026.11.30-00.44.23:657][164]LogOnline: OSS: Created online subsystem instance for: :Context_20
+[2026.11.30-00.44.23:657][164]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.44.23:658][164]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.44.23:660][164]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.44.23:660][164]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.44.23:661][164]vr.PixelDensity = "1"
+[2026.11.30-00.44.23:666][164]PIE: Server logged in
+[2026.11.30-00.44.23:670][164]PIE: Play in editor total start time 0.317 seconds.
+[2026.11.30-00.44.23:699][164]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.44.23:757][164]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.44.25:157][248]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.44.25:180][250]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.44.25:351][262]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.44.25:797][294]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.44.25:880][300]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.44.28:145][463]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.44.29:117][533]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.29:242][542]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.33:410][842]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.33:522][850]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.34:230][901]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.34:368][911]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.35:481][991]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.44.35:633][  2]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.44.36:022][ 30]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.36:160][ 40]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.44.36:313][ 51]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.44.38:815][230]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.44.40:037][318]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.44.48:475][888]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.44.48:476][888]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.44.48:476][888]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.44.48:479][888]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.44.48:479][888]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.44.48:493][888]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.44.48:496][888]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.44.48:544][888]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.11.30-00.44.48:545][888]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.44.48:545][888]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2026.11.30-00.44.48:546][888]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2026.11.30-00.44.48:551][888]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.44.48:551][888]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.44.48:552][888]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.11.30-00.44.48:606][889]LogPlayLevel: Display: Destroying online subsystem :Context_20
+[2026.11.30-00.44.52:461][236]LogDebuggerCommands: Repeating last play command: VR Preview
+[2026.11.30-00.44.52:466][236]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.30-00.44.52:467][236]LogPlayLevel: [PlayLevel] Compiling Target before play...
+[2026.11.30-00.44.52:547][236]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.11.30-00.44.52:549][236]LogPlayLevel: PlayLevel: Blueprint regeneration took 82 ms (1 blueprints)
+[2026.11.30-00.44.52:549][236]PIE: New page: PIE session: VRTemplateMap (Nov 29, 2026, 10:44:52 AM)
+[2026.11.30-00.44.52:549][236]LogPlayLevel: Creating play world package: /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.44.52:556][236]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006498s)
+[2026.11.30-00.44.52:556][236]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/VRTemplate/Maps/VRTemplateMap.VRTemplateMap to /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap (0.006583s)
+[2026.11.30-00.44.52:556][236]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2026.11.30-00.44.52:556][236]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.11.30-00.44.52:556][236]LogAIModule: Creating AISystem for world VRTemplateMap
+[2026.11.30-00.44.52:556][236]LogPlayLevel: PIE: World Init took: (0.000616s)
+[2026.11.30-00.44.52:605][236]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.11.30-00.44.52:605][236]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.11.30-00.44.52:605][236]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-00.44.52:605][236]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-00.44.52:606][236]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2026.11.30-00.44.52:606][236]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2026.11.30-00.44.52:606][236]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-00.44.52:608][236]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.30-00.44.52:643][236]LogAudioMixer: Display: Using Audio Hardware Device Headphones (soundcore Q20i)
+[2026.11.30-00.44.52:643][236]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-00.44.52:643][236]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-00.44.52:643][236]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-00.44.52:644][236]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=8
+[2026.11.30-00.44.52:644][236]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.11.30-00.44.52:645][236]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.11.30-00.44.52:645][236]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=8
+[2026.11.30-00.44.52:645][236]LogInit: FAudioDevice initialized.
+[2026.11.30-00.44.52:645][236]LogAudio: Display: Audio Device (ID: 8) registered with world 'VRTemplateMap'.
+[2026.11.30-00.44.52:665][236]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.44.52:851][236]LogLoad: Game class is 'VRGameMode_C'
+[2026.11.30-00.44.52:855][236]LogWorld: Bringing World /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap.VRTemplateMap up for play (max tick rate 0) at 2026.11.29-17.44.52
+[2026.11.30-00.44.52:855][236]LogWorld: Bringing up level for play took: 0.003794
+[2026.11.30-00.44.52:857][236]LogOnline: OSS: Created online subsystem instance for: :Context_21
+[2026.11.30-00.44.52:857][236]LogSpawn: Warning: SpawnActor failed because no class was specified
+[2026.11.30-00.44.52:858][236]LogSlate: New Slate User Created.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.44.52:860][236]LogSlate: Slate User Registered.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.44.52:861][236]Cmd: vr.PixelDensity 1.0
+[2026.11.30-00.44.52:861][236]vr.PixelDensity = "1"
+[2026.11.30-00.44.52:866][236]PIE: Server logged in
+[2026.11.30-00.44.52:871][236]PIE: Play in editor total start time 0.404 seconds.
+[2026.11.30-00.44.52:932][236]LogViewport: Scene viewport resized to 1280x686, mode Windowed.
+[2026.11.30-00.44.52:978][236]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2026.11.30-00.44.54:574][332]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.44.54:596][334]LogProfilingDebugging: Allocated a 1024 x 1024 texture for HMD canvas layer
+[2026.11.30-00.44.54:657][337]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.45.05:854][134]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.45.06:173][157]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.45.06:409][174]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.45.07:466][250]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.07:578][258]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.09:537][399]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.45.09:731][413]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) A Press
+[2026.11.30-00.45.10:134][442]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:244][450]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:383][460]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:452][465]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:592][475]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:702][483]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:828][492]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.10:925][499]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Trigger
+[2026.11.30-00.45.11:272][524]LogBlueprintUserMessages: [VRPawn_C_0] Oculus Touch (R) Grip
+[2026.11.30-00.45.12:455][609]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.45.12:525][614]LogBlueprintUserMessages: [VRPawn_C_0] Left Alt
+[2026.11.30-00.45.14:975][782]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-00.45.14:976][782]LogWorld: BeginTearingDown for /Game/VRTemplate/Maps/UEDPIE_0_VRTemplateMap
+[2026.11.30-00.45.14:976][782]LogSlate: Window 'HW3 Preview [NetMode: Standalone]  (64-bit/SM5) OpenXR Oculus (1.208.0)' being destroyed
+[2026.11.30-00.45.14:979][782]LogWorld: UWorld::CleanupWorld for VRTemplateMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.45.14:980][782]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.45.14:994][782]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-00.45.14:999][782]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.45.15:057][782]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2026.11.30-00.45.15:057][782]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2026.11.30-00.45.15:058][782]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2026.11.30-00.45.15:063][782]LogSlate: Slate User Unregistered.  User Index 8
+[2026.11.30-00.45.15:063][782]LogSlate: Slate User Destroyed.  User Index 8, Is Virtual User: 1
+[2026.11.30-00.45.15:064][782]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.11.30-00.45.15:120][783]LogPlayLevel: Display: Destroying online subsystem :Context_21
+[2026.11.30-00.50.56:231][606]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.11.30-00.50.56:258][606]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/VRTemplate/Maps/VRTemplateMap_Auto1
+[2026.11.30-00.50.56:259][606]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/VRTemplateMap_Auto1070A4C364A262A10FE8359A2E0423A72.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Autosaves/Game/VRTemplate/Maps/VRTemplateMap_Auto1.umap'
+[2026.11.30-00.50.56:262][606]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/VRTemplate/Maps/VRTemplateMap' took 0.082
+[2026.11.30-00.50.56:262][606]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.082
+[2026.11.30-00.50.56:262][606]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/VRTemplate/Blueprints/Target] ([2] browsable assets)...
+[2026.11.30-00.50.56:312][606]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/VRTemplate/Blueprints/Target.Target]
+[2026.11.30-00.50.56:312][606]OBJ SavePackage: Finished generating thumbnails for package [/Game/VRTemplate/Blueprints/Target]
+[2026.11.30-00.50.56:316][606]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/VRTemplate/Blueprints/Target_Auto1
+[2026.11.30-00.50.56:316][606]LogSavePackage: Moving 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Target_Auto1D5482F7D49672DC1538DA0A349D21E9F.tmp' to 'C:/Users/jacob/OneDrive/Documents/Unreal Projects/HW3/Saved/Autosaves/Game/VRTemplate/Blueprints/Target_Auto1.uasset'
+[2026.11.30-00.50.56:318][606]LogFileHelpers: Auto-saving content packages took 0.055
+[2026.11.30-00.51.22:829][367]LogSlateStyle: Warning: Unable to find Slate Widget Style 'Window.Buttons.Close'. Using FButtonStyle defaults instead.
+[2026.11.30-00.51.22:829][367]LogSlateStyle: Warning: Unable to find Slate Widget Style 'Window.Buttons.Close'. Using FButtonStyle defaults instead.
+[2026.11.30-00.51.23:379][411]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.11.30-00.51.25:319][411]LogSlate: Window 'Delete Assets' being destroyed
+[2026.11.30-00.51.25:398][411]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-00.51.25:398][411]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-00.51.25:440][411]LogUObjectGlobals: Force Deleting 1 Package(s):
+	Asset Name: /Game/VRTemplate/Blueprints/Target.Target
+	Asset Type: Blueprint
+[2026.11.30-00.51.25:707][411]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.11.30-00.51.25:784][411]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.11.30-00.51.25:826][411]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.11.30-00.51.25:866][411]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.11.30-00.51.32:635][863]LogWindows: Error: === Critical error: ===
+[2026.11.30-00.51.32:635][863]LogWindows: Error: 
+[2026.11.30-00.51.32:635][863]LogWindows: Error: Fatal error!
+[2026.11.30-00.51.32:635][863]LogWindows: Error: 
+[2026.11.30-00.51.32:635][863]LogWindows: Error: Unhandled Exception: EXCEPTION_ACCESS_VIOLATION reading address 0x00007fbd40da1b88
+[2026.11.30-00.51.32:635][863]LogWindows: Error: 
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x00007ffd40538da5 UnrealEditor-SlateCore.dll!UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x41b0000042ee0000 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x000000d48c779fd0 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x0000073403900c18 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x00007ffd40a40e4b UnrealEditor-Slate.dll!UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x000007340390f410 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x00007ffd40b4ca45 UnrealEditor-Slate.dll!UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x000007333f800000 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x00000733cf7c4600 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x00000733cf7c4600 UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: [Callstack] 0x00007ffd40b32462 UnrealEditor-Slate.dll!UnknownFunction []
+[2026.11.30-00.51.32:635][863]LogWindows: Error: 
+[2026.11.30-00.51.32:645][863]LogThreadingWindows: Error: Runnable thread StallDetectorThread crashed.
+[2026.11.30-00.51.32:645][863]LogWindows: Error: HandleError re-entered.
+[2026.11.30-00.51.32:645][863]LogWindows: FPlatformMisc::RequestExit(1)
+[2026.11.30-00.51.32:645][863]LogWindows: FPlatformMisc::RequestExitWithStatus(1, 3)
+[2026.11.30-00.51.32:645][863]LogExit: Executing StaticShutdownAfterError
+[2026.11.30-00.51.32:645][863]LogCore: Engine exit requested (reason: Win RequestExit)
+[2026.11.30-00.51.32:653][863]Log file closed, 11/29/26 17:51:32
